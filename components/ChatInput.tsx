@@ -887,6 +887,8 @@ const handleLiveChatMessage = async (messageText: string) => {
           </div>
         )}
 
+         {/* its good */}
+
         {selectedFiles.length > 0 && (
           <div className="mb-3 flex flex-wrap gap-2">
             {selectedFiles.map((file, index) => (
